@@ -1,0 +1,249 @@
+
+body {
+    background-color: #FBF8F1;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+.hero{
+  padding: 10px;
+  margin: 10px ;
+  text-align: center;
+  color: #2c2c2c;
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    padding: 15px 40px;
+    background-color: transparent;
+    position: relative;
+
+}
+#recent-heading{
+  font-size:25px;
+  color: #2c2c2c;
+  margin: 10px;
+  padding-left: 50px;
+}
+.brand a{
+    text-decoration: none;
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #333;
+}
+.primary-navigation {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+ .primary-navigation ul{
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+.primary-navigation a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+.books-grid{
+  align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 90px;
+    margin-right: 50px;
+    gap: 30px;
+}
+.book-title{
+    color: #2c2c2c;
+    padding: 0;
+    margin: 0;
+    font-size: 20px;
+    text-align: center;
+}
+.book-author{
+    color: #C9C9C9;
+    padding: 0;
+    margin: 0;
+    font-size: 10px;
+    text-align: center
+}
+ form
+ {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+ }
+input[type="search"]{
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 20px 0 0 20px;
+    padding: 10px 15px;
+    border-right: 0;
+    outline: none;
+    font-size: 0.8rem;
+}
+button[type="submit"]
+{
+  padding:10px 15px ;
+  color: #818181;
+  background-color: #54BAB9;
+  border: 1px solid #ccc;
+  border-left: none;
+  border-radius: 0 20px 20px 0;
+  cursor: pointer;
+  font-weight: bold;
+
+}
+.bookweeek {
+  margin-top: 40px;
+}
+
+.bookweeek h2 {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  margin-left: 50px;
+}
+
+.featured {
+  background-color: #fdf7ef;
+  display: flex;
+  align-items: center;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  margin: 0 auto;
+  width: 90%;
+}
+
+.featured .cover img {
+  width: 260px;
+  height: auto;
+  border-radius: 0;
+}
+
+
+.bookinfo {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 40px;
+}
+
+.resume {
+  max-width: 600px;
+}
+
+.resume .booktitle {
+  font-size: 2rem;
+  color: #222;
+  margin: 0 0 10px 0;
+  text-transform: capitalize;
+}
+
+.resume .bookinf {
+  color: #d48a00;
+  font-size: 0.9rem;
+  margin-bottom: 15
+}
+
+footer{
+    width: auto;
+    height: 150px;
+    background-color: #F9F2E7;
+}
+.mimir{
+  font-size: 90px;
+  padding-top: 50px;
+    text-align: center;
+    font-size: 2em;
+     font-family:Arial, Helvetica, sans-serif;
+     padding-bottom: 0;
+     margin: 0;
+
+}
+.smi{
+  font-size: 10px;
+  text-align: center;
+  padding: 0;
+  margin-top:3px;
+  color: #CAAF8D;
+
+}
+
+
+
+body {
+  background-color: #FBF8F1;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #222;
+}
+
+.single-book {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  background-color: #fdf7ef;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  width: 90%;
+  margin: 60px auto;
+  padding: 30px;
+  gap: 40px;
+}
+
+.single-book img {
+  width: 230px;
+  height: auto;
+  border-radius: 5px;
+}
+
+.single-book h1 {
+  font-size: 2.2rem;
+  text-transform: capitalize;
+  margin-bottom: 10px;
+}
+
+.single-book .author {
+  color: #d48a00;
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+}
+
+.single-book .description {
+  line-height: 1.6;
+  font-size: 0.95rem;
+  max-width: 600px;
+  color: #333;
+}
+
+footer {
+  background-color: #F9F2E7;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+footer h2 {
+  margin: 0;
+}
+
+.primary-navigation ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  padding: 0;
+}
+
+.primary-navigation a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
